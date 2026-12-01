@@ -824,6 +824,7 @@
 | [0872-leaf-similar-trees](https://github.com/lokesh2506/LEETCODE/tree/master/0872-leaf-similar-trees) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/lokesh2506/LEETCODE/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [0979-distribute-coins-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/lokesh2506/LEETCODE/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1110-delete-nodes-and-return-forest](https://github.com/lokesh2506/LEETCODE/tree/master/1110-delete-nodes-and-return-forest) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/lokesh2506/LEETCODE/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -861,6 +862,7 @@
 | [0814-binary-tree-pruning](https://github.com/lokesh2506/LEETCODE/tree/master/0814-binary-tree-pruning) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/lokesh2506/LEETCODE/tree/master/0872-leaf-similar-trees) |
+| [0979-distribute-coins-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/lokesh2506/LEETCODE/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1110-delete-nodes-and-return-forest](https://github.com/lokesh2506/LEETCODE/tree/master/1110-delete-nodes-and-return-forest) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/lokesh2506/LEETCODE/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -904,6 +906,7 @@
 | [0872-leaf-similar-trees](https://github.com/lokesh2506/LEETCODE/tree/master/0872-leaf-similar-trees) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/lokesh2506/LEETCODE/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [0979-distribute-coins-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/lokesh2506/LEETCODE/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1110-delete-nodes-and-return-forest](https://github.com/lokesh2506/LEETCODE/tree/master/1110-delete-nodes-and-return-forest) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/lokesh2506/LEETCODE/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -944,6 +947,7 @@
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/lokesh2506/LEETCODE/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
+| [0979-distribute-coins-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/lokesh2506/LEETCODE/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Hash Function
