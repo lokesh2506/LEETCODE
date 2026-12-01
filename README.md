@@ -795,6 +795,7 @@
 | [0814-binary-tree-pruning](https://github.com/lokesh2506/LEETCODE/tree/master/0814-binary-tree-pruning) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/lokesh2506/LEETCODE/tree/master/0872-leaf-similar-trees) |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/lokesh2506/LEETCODE/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/lokesh2506/LEETCODE/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/lokesh2506/LEETCODE/tree/master/1325-delete-leaves-with-a-given-value) |
@@ -824,6 +825,7 @@
 | [0814-binary-tree-pruning](https://github.com/lokesh2506/LEETCODE/tree/master/0814-binary-tree-pruning) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/lokesh2506/LEETCODE/tree/master/0872-leaf-similar-trees) |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/lokesh2506/LEETCODE/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/lokesh2506/LEETCODE/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/lokesh2506/LEETCODE/tree/master/1325-delete-leaves-with-a-given-value) |
@@ -855,6 +857,7 @@
 | [0814-binary-tree-pruning](https://github.com/lokesh2506/LEETCODE/tree/master/0814-binary-tree-pruning) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/lokesh2506/LEETCODE/tree/master/0872-leaf-similar-trees) |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/lokesh2506/LEETCODE/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/lokesh2506/LEETCODE/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/lokesh2506/LEETCODE/tree/master/1325-delete-leaves-with-a-given-value) |
