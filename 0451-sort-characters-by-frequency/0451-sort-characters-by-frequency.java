@@ -6,8 +6,9 @@ class Solution {
             map.put(c, map.getOrDefault(c, 0) + 1);
         }
 
-
-        PriorityQueue<Character> maxHeap = new PriorityQueue<>((a,b)-> map.get(b) - map.get(a));
+        PriorityQueue<Character> maxHeap = new PriorityQueue<>((a, b) -> Integer.compare(map.get(b), map.get(a)));
+        // PriorityQueue<Character> maxHeap = new PriorityQueue<>((a,b)-> map.get(b) - map.get(a));
+        // this work but we need to compare for safer version
 
         for(char ch : map.keySet()){
             maxHeap.offer(ch);
