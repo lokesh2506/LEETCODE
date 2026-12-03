@@ -1,28 +1,27 @@
 class Solution {
     public String frequencySort(String s) {
-        int freq[] = new int[128];
-        StringBuilder sb = new StringBuilder();
-
-        for(int i=0;i<s.length();i++){
-            int ch = s.charAt(i);
-            freq[ch]++;
+        Map<Character, Integer> map = new HashMap<>();
+        
+        for (char c : s.toCharArray()) {
+            map.put(c, map.getOrDefault(c, 0) + 1);
         }
 
-        while(sb.length() < s.length()){
 
-            int maxIndx = 0;
+        PriorityQueue<Character> maxHeap = new PriorityQueue<>((a,b)-> map.get(b) - map.get(a));
 
-            for(int i=1;i<128;i++){
-                if(freq[maxIndx] <  freq[i]){
-                    maxIndx = i;
-                }
+        for(char ch : map.keySet()){
+            maxHeap.offer(ch);
+        }
+
+        StringBuilder sb = new StringBuilder();
+
+        while(!maxHeap.isEmpty()){
+            char ch = maxHeap.poll();
+            int size = map.get(ch);
+
+            for(int i=0;i<size;i++){
+                sb.append(ch);
             }
-
-            for(int i=0;i<freq[maxIndx];i++){
-                sb.append((char) maxIndx);
-            }
-
-            freq[maxIndx] = 0;
         }
 
         return sb.toString();
