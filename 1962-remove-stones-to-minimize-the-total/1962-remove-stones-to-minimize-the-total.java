@@ -2,7 +2,7 @@ class Solution {
     public int minStoneSum(int[] piles, int k) {
         int sum = 0;
 
-        PriorityQueue<Integer> maxHeap = new PriorityQueue<>(Collections.reverseOrder());
+        PriorityQueue<Integer> maxHeap = new PriorityQueue<>((a,b)->Integer.compare(b,a));
 
         for (int pile : piles) {
             maxHeap.offer(pile);
