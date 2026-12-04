@@ -178,6 +178,7 @@
 | [2751-robot-collisions](https://github.com/lokesh2506/LEETCODE/tree/master/2751-robot-collisions) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/lokesh2506/LEETCODE/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/lokesh2506/LEETCODE/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/lokesh2506/LEETCODE/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3254-find-the-power-of-k-size-subarrays-i](https://github.com/lokesh2506/LEETCODE/tree/master/3254-find-the-power-of-k-size-subarrays-i) |
 ## Two Pointers
 |  |
@@ -260,6 +261,7 @@
 | [2352-equal-row-and-column-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/lokesh2506/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 | [2751-robot-collisions](https://github.com/lokesh2506/LEETCODE/tree/master/2751-robot-collisions) |
+| [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/lokesh2506/LEETCODE/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -660,6 +662,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/lokesh2506/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/lokesh2506/LEETCODE/tree/master/1046-last-stone-weight) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/lokesh2506/LEETCODE/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/lokesh2506/LEETCODE/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Monotonic Queue
 |  |
 | ------- |
