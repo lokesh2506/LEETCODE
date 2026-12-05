@@ -356,6 +356,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/lokesh2506/LEETCODE/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1208-get-equal-substrings-within-budget](https://github.com/lokesh2506/LEETCODE/tree/master/1208-get-equal-substrings-within-budget) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/lokesh2506/LEETCODE/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1405-longest-happy-string](https://github.com/lokesh2506/LEETCODE/tree/master/1405-longest-happy-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/lokesh2506/LEETCODE/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/lokesh2506/LEETCODE/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/lokesh2506/LEETCODE/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -589,6 +590,7 @@
 | [0767-reorganize-string](https://github.com/lokesh2506/LEETCODE/tree/master/0767-reorganize-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/lokesh2506/LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1382-balance-a-binary-search-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1382-balance-a-binary-search-tree) |
+| [1405-longest-happy-string](https://github.com/lokesh2506/LEETCODE/tree/master/1405-longest-happy-string) |
 | [1802-maximum-value-at-a-given-index-in-a-bounded-array](https://github.com/lokesh2506/LEETCODE/tree/master/1802-maximum-value-at-a-given-index-in-a-bounded-array) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/lokesh2506/LEETCODE/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1903-largest-odd-number-in-string](https://github.com/lokesh2506/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
@@ -667,6 +669,7 @@
 | [0786-k-th-smallest-prime-fraction](https://github.com/lokesh2506/LEETCODE/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0973-k-closest-points-to-origin](https://github.com/lokesh2506/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/lokesh2506/LEETCODE/tree/master/1046-last-stone-weight) |
+| [1405-longest-happy-string](https://github.com/lokesh2506/LEETCODE/tree/master/1405-longest-happy-string) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/lokesh2506/LEETCODE/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/lokesh2506/LEETCODE/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Monotonic Queue
