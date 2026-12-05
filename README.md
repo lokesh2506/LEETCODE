@@ -101,6 +101,7 @@
 | [0525-contiguous-array](https://github.com/lokesh2506/LEETCODE/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/lokesh2506/LEETCODE/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/lokesh2506/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
+| [0621-task-scheduler](https://github.com/lokesh2506/LEETCODE/tree/master/0621-task-scheduler) |
 | [0704-binary-search](https://github.com/lokesh2506/LEETCODE/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/lokesh2506/LEETCODE/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/lokesh2506/LEETCODE/tree/master/0724-find-pivot-index) |
@@ -291,6 +292,7 @@
 | [0525-contiguous-array](https://github.com/lokesh2506/LEETCODE/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/lokesh2506/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/lokesh2506/LEETCODE/tree/master/0567-permutation-in-string) |
+| [0621-task-scheduler](https://github.com/lokesh2506/LEETCODE/tree/master/0621-task-scheduler) |
 | [0652-find-duplicate-subtrees](https://github.com/lokesh2506/LEETCODE/tree/master/0652-find-duplicate-subtrees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/lokesh2506/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0726-number-of-atoms](https://github.com/lokesh2506/LEETCODE/tree/master/0726-number-of-atoms) |
@@ -372,6 +374,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/lokesh2506/LEETCODE/tree/master/0169-majority-element) |
 | [0451-sort-characters-by-frequency](https://github.com/lokesh2506/LEETCODE/tree/master/0451-sort-characters-by-frequency) |
+| [0621-task-scheduler](https://github.com/lokesh2506/LEETCODE/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/lokesh2506/LEETCODE/tree/master/0767-reorganize-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/lokesh2506/LEETCODE/tree/master/0992-subarrays-with-k-different-integers) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/lokesh2506/LEETCODE/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
@@ -566,6 +569,7 @@
 | [0268-missing-number](https://github.com/lokesh2506/LEETCODE/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/lokesh2506/LEETCODE/tree/master/0295-find-median-from-data-stream) |
 | [0451-sort-characters-by-frequency](https://github.com/lokesh2506/LEETCODE/tree/master/0451-sort-characters-by-frequency) |
+| [0621-task-scheduler](https://github.com/lokesh2506/LEETCODE/tree/master/0621-task-scheduler) |
 | [0726-number-of-atoms](https://github.com/lokesh2506/LEETCODE/tree/master/0726-number-of-atoms) |
 | [0767-reorganize-string](https://github.com/lokesh2506/LEETCODE/tree/master/0767-reorganize-string) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/lokesh2506/LEETCODE/tree/master/0786-k-th-smallest-prime-fraction) |
@@ -586,6 +590,7 @@
 | [0011-container-with-most-water](https://github.com/lokesh2506/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/lokesh2506/LEETCODE/tree/master/0334-increasing-triplet-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/lokesh2506/LEETCODE/tree/master/0410-split-array-largest-sum) |
+| [0621-task-scheduler](https://github.com/lokesh2506/LEETCODE/tree/master/0621-task-scheduler) |
 | [0680-valid-palindrome-ii](https://github.com/lokesh2506/LEETCODE/tree/master/0680-valid-palindrome-ii) |
 | [0767-reorganize-string](https://github.com/lokesh2506/LEETCODE/tree/master/0767-reorganize-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/lokesh2506/LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -665,6 +670,7 @@
 | [0295-find-median-from-data-stream](https://github.com/lokesh2506/LEETCODE/tree/master/0295-find-median-from-data-stream) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/lokesh2506/LEETCODE/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0451-sort-characters-by-frequency](https://github.com/lokesh2506/LEETCODE/tree/master/0451-sort-characters-by-frequency) |
+| [0621-task-scheduler](https://github.com/lokesh2506/LEETCODE/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/lokesh2506/LEETCODE/tree/master/0767-reorganize-string) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/lokesh2506/LEETCODE/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0973-k-closest-points-to-origin](https://github.com/lokesh2506/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
