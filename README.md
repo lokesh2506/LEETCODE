@@ -344,6 +344,7 @@
 | [0166-fraction-to-recurring-decimal](https://github.com/lokesh2506/LEETCODE/tree/master/0166-fraction-to-recurring-decimal) |
 | [0205-isomorphic-strings](https://github.com/lokesh2506/LEETCODE/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/lokesh2506/LEETCODE/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0224-basic-calculator](https://github.com/lokesh2506/LEETCODE/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/lokesh2506/LEETCODE/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/lokesh2506/LEETCODE/tree/master/0290-word-pattern) |
@@ -725,6 +726,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/lokesh2506/LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/lokesh2506/LEETCODE/tree/master/0211-design-add-and-search-words-data-structure) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -750,6 +752,7 @@
 | ------- |
 | [0155-min-stack](https://github.com/lokesh2506/LEETCODE/tree/master/0155-min-stack) |
 | [0208-implement-trie-prefix-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/lokesh2506/LEETCODE/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0225-implement-stack-using-queues](https://github.com/lokesh2506/LEETCODE/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/lokesh2506/LEETCODE/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/lokesh2506/LEETCODE/tree/master/0295-find-median-from-data-stream) |
@@ -937,6 +940,7 @@
 | [0129-sum-root-to-leaf-numbers](https://github.com/lokesh2506/LEETCODE/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0145-binary-tree-postorder-traversal](https://github.com/lokesh2506/LEETCODE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/lokesh2506/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/lokesh2506/LEETCODE/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0226-invert-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/lokesh2506/LEETCODE/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
