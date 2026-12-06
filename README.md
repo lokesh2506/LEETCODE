@@ -164,6 +164,7 @@
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/lokesh2506/LEETCODE/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/lokesh2506/LEETCODE/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/lokesh2506/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/lokesh2506/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/lokesh2506/LEETCODE/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/lokesh2506/LEETCODE/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/lokesh2506/LEETCODE/tree/master/2251-number-of-flowers-in-full-bloom) |
@@ -372,6 +373,7 @@
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/lokesh2506/LEETCODE/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [1903-largest-odd-number-in-string](https://github.com/lokesh2506/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/lokesh2506/LEETCODE/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/lokesh2506/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2390-removing-stars-from-a-string](https://github.com/lokesh2506/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 | [2938-separate-black-and-white-balls](https://github.com/lokesh2506/LEETCODE/tree/master/2938-separate-black-and-white-balls) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/lokesh2506/LEETCODE/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
@@ -617,6 +619,7 @@
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0572-subtree-of-another-tree) |
 | [0796-rotate-string](https://github.com/lokesh2506/LEETCODE/tree/master/0796-rotate-string) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/lokesh2506/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Quicksort
 |  |
 | ------- |
