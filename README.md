@@ -182,6 +182,7 @@
 | [2751-robot-collisions](https://github.com/lokesh2506/LEETCODE/tree/master/2751-robot-collisions) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/lokesh2506/LEETCODE/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/lokesh2506/LEETCODE/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/lokesh2506/LEETCODE/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/lokesh2506/LEETCODE/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3254-find-the-power-of-k-size-subarrays-i](https://github.com/lokesh2506/LEETCODE/tree/master/3254-find-the-power-of-k-size-subarrays-i) |
 ## Two Pointers
@@ -376,6 +377,7 @@
 | [2185-counting-words-with-a-given-prefix](https://github.com/lokesh2506/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2390-removing-stars-from-a-string](https://github.com/lokesh2506/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 | [2938-separate-black-and-white-balls](https://github.com/lokesh2506/LEETCODE/tree/master/2938-separate-black-and-white-balls) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/lokesh2506/LEETCODE/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/lokesh2506/LEETCODE/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## Counting
@@ -620,6 +622,7 @@
 | [0572-subtree-of-another-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0572-subtree-of-another-tree) |
 | [0796-rotate-string](https://github.com/lokesh2506/LEETCODE/tree/master/0796-rotate-string) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/lokesh2506/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/lokesh2506/LEETCODE/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Quicksort
 |  |
 | ------- |
@@ -730,6 +733,7 @@
 | [0014-longest-common-prefix](https://github.com/lokesh2506/LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/lokesh2506/LEETCODE/tree/master/0211-design-add-and-search-words-data-structure) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/lokesh2506/LEETCODE/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -1075,6 +1079,7 @@
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0572-subtree-of-another-tree) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/lokesh2506/LEETCODE/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -1117,4 +1122,8 @@
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/lokesh2506/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
+## Rolling Hash
+|  |
+| ------- |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/lokesh2506/LEETCODE/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 <!---LeetCode Topics End-->
