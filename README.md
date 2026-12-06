@@ -175,6 +175,7 @@
 | [2439-minimize-maximum-of-array](https://github.com/lokesh2506/LEETCODE/tree/master/2439-minimize-maximum-of-array) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/lokesh2506/LEETCODE/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/lokesh2506/LEETCODE/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2462-total-cost-to-hire-k-workers](https://github.com/lokesh2506/LEETCODE/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2560-house-robber-iv](https://github.com/lokesh2506/LEETCODE/tree/master/2560-house-robber-iv) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2751-robot-collisions](https://github.com/lokesh2506/LEETCODE/tree/master/2751-robot-collisions) |
@@ -220,6 +221,7 @@
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/lokesh2506/LEETCODE/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/lokesh2506/LEETCODE/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/lokesh2506/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2462-total-cost-to-hire-k-workers](https://github.com/lokesh2506/LEETCODE/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2938-separate-black-and-white-balls](https://github.com/lokesh2506/LEETCODE/tree/master/2938-separate-black-and-white-balls) |
 ## Bit Manipulation
@@ -262,6 +264,7 @@
 | [2181-merge-nodes-in-between-zeros](https://github.com/lokesh2506/LEETCODE/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2352-equal-row-and-column-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/lokesh2506/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
+| [2462-total-cost-to-hire-k-workers](https://github.com/lokesh2506/LEETCODE/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2751-robot-collisions](https://github.com/lokesh2506/LEETCODE/tree/master/2751-robot-collisions) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/lokesh2506/LEETCODE/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Hash Table
@@ -680,6 +683,7 @@
 | [1405-longest-happy-string](https://github.com/lokesh2506/LEETCODE/tree/master/1405-longest-happy-string) |
 | [1834-single-threaded-cpu](https://github.com/lokesh2506/LEETCODE/tree/master/1834-single-threaded-cpu) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/lokesh2506/LEETCODE/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [2462-total-cost-to-hire-k-workers](https://github.com/lokesh2506/LEETCODE/tree/master/2462-total-cost-to-hire-k-workers) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/lokesh2506/LEETCODE/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Monotonic Queue
 |  |
