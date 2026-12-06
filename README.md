@@ -152,6 +152,7 @@
 | [1774-closest-dessert-cost](https://github.com/lokesh2506/LEETCODE/tree/master/1774-closest-dessert-cost) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/lokesh2506/LEETCODE/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/lokesh2506/LEETCODE/tree/master/1814-count-nice-pairs-in-an-array) |
+| [1834-single-threaded-cpu](https://github.com/lokesh2506/LEETCODE/tree/master/1834-single-threaded-cpu) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/lokesh2506/LEETCODE/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/lokesh2506/LEETCODE/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1920-build-array-from-permutation](https://github.com/lokesh2506/LEETCODE/tree/master/1920-build-array-from-permutation) |
@@ -578,6 +579,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/lokesh2506/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/lokesh2506/LEETCODE/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1552-magnetic-force-between-two-balls](https://github.com/lokesh2506/LEETCODE/tree/master/1552-magnetic-force-between-two-balls) |
+| [1834-single-threaded-cpu](https://github.com/lokesh2506/LEETCODE/tree/master/1834-single-threaded-cpu) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/lokesh2506/LEETCODE/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/lokesh2506/LEETCODE/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/lokesh2506/LEETCODE/tree/master/2251-number-of-flowers-in-full-bloom) |
@@ -676,6 +678,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/lokesh2506/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/lokesh2506/LEETCODE/tree/master/1046-last-stone-weight) |
 | [1405-longest-happy-string](https://github.com/lokesh2506/LEETCODE/tree/master/1405-longest-happy-string) |
+| [1834-single-threaded-cpu](https://github.com/lokesh2506/LEETCODE/tree/master/1834-single-threaded-cpu) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/lokesh2506/LEETCODE/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/lokesh2506/LEETCODE/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Monotonic Queue
