@@ -24,21 +24,25 @@ class Solution {
 
 
         while(!queue.isEmpty()){
-            int [] top = queue.poll();
+            int size = queue.size();
 
-            int r = top[0];
-            int c = top[1];
+            for(int i=0;i<size;i++){
+                int [] top = queue.poll();
 
-            for(int k=0;k<4;k++){
-                int nr = r + dr[k];
-                int nc = c + dc[k];
+                int r = top[0];
+                int c = top[1];
 
-                if(nr >=0 && nc >=0 && nr <rowSize && nc < colSize &&
-                ans[nr][nc] == -1){
+                for(int k=0;k<4;k++){
+                    int nr = r + dr[k];
+                    int nc = c + dc[k];
 
-                    ans[nr][nc] = ans[r][c] + 1;
+                    if(nr >=0 && nc >=0 && nr <rowSize && nc < colSize &&
+                    ans[nr][nc] == -1){
 
-                    queue.offer(new int[]{nr,nc});
+                        ans[nr][nc] = ans[r][c] + 1;
+
+                        queue.offer(new int[]{nr,nc});
+                    }
                 }
             }
         }
