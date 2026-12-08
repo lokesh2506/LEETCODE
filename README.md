@@ -73,6 +73,7 @@
 | [0119-pascals-triangle-ii](https://github.com/lokesh2506/LEETCODE/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/lokesh2506/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/lokesh2506/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
+| [0130-surrounded-regions](https://github.com/lokesh2506/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/lokesh2506/LEETCODE/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/lokesh2506/LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/lokesh2506/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -249,6 +250,7 @@
 | [0073-set-matrix-zeroes](https://github.com/lokesh2506/LEETCODE/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/lokesh2506/LEETCODE/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/lokesh2506/LEETCODE/tree/master/0085-maximal-rectangle) |
+| [0130-surrounded-regions](https://github.com/lokesh2506/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/lokesh2506/LEETCODE/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/lokesh2506/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 | [0542-01-matrix](https://github.com/lokesh2506/LEETCODE/tree/master/0542-01-matrix) |
@@ -786,6 +788,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/lokesh2506/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
+| [0130-surrounded-regions](https://github.com/lokesh2506/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/lokesh2506/LEETCODE/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/lokesh2506/LEETCODE/tree/master/0695-max-area-of-island) |
 ## Longest Increasing Subsequence
@@ -957,6 +960,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/lokesh2506/LEETCODE/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/lokesh2506/LEETCODE/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/lokesh2506/LEETCODE/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0130-surrounded-regions](https://github.com/lokesh2506/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/lokesh2506/LEETCODE/tree/master/0133-clone-graph) |
 | [0145-binary-tree-postorder-traversal](https://github.com/lokesh2506/LEETCODE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/lokesh2506/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
@@ -1065,6 +1069,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/lokesh2506/LEETCODE/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/lokesh2506/LEETCODE/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0130-surrounded-regions](https://github.com/lokesh2506/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/lokesh2506/LEETCODE/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/lokesh2506/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/lokesh2506/LEETCODE/tree/master/0200-number-of-islands) |
