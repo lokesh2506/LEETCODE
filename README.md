@@ -104,6 +104,7 @@
 | [0542-01-matrix](https://github.com/lokesh2506/LEETCODE/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/lokesh2506/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/lokesh2506/LEETCODE/tree/master/0621-task-scheduler) |
+| [0695-max-area-of-island](https://github.com/lokesh2506/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/lokesh2506/LEETCODE/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/lokesh2506/LEETCODE/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/lokesh2506/LEETCODE/tree/master/0724-find-pivot-index) |
@@ -251,6 +252,7 @@
 | [0200-number-of-islands](https://github.com/lokesh2506/LEETCODE/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/lokesh2506/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 | [0542-01-matrix](https://github.com/lokesh2506/LEETCODE/tree/master/0542-01-matrix) |
+| [0695-max-area-of-island](https://github.com/lokesh2506/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0832-flipping-an-image](https://github.com/lokesh2506/LEETCODE/tree/master/0832-flipping-an-image) |
 | [0994-rotting-oranges](https://github.com/lokesh2506/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1672-richest-customer-wealth](https://github.com/lokesh2506/LEETCODE/tree/master/1672-richest-customer-wealth) |
@@ -784,6 +786,7 @@
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/lokesh2506/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/lokesh2506/LEETCODE/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/lokesh2506/LEETCODE/tree/master/0695-max-area-of-island) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -968,6 +971,7 @@
 | [0652-find-duplicate-subtrees](https://github.com/lokesh2506/LEETCODE/tree/master/0652-find-duplicate-subtrees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/lokesh2506/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0662-maximum-width-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/lokesh2506/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/lokesh2506/LEETCODE/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0814-binary-tree-pruning](https://github.com/lokesh2506/LEETCODE/tree/master/0814-binary-tree-pruning) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -1068,6 +1072,7 @@
 | [0542-01-matrix](https://github.com/lokesh2506/LEETCODE/tree/master/0542-01-matrix) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/lokesh2506/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0662-maximum-width-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/lokesh2506/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/lokesh2506/LEETCODE/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
