@@ -131,6 +131,7 @@
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/lokesh2506/LEETCODE/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/lokesh2506/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1014-best-sightseeing-pair](https://github.com/lokesh2506/LEETCODE/tree/master/1014-best-sightseeing-pair) |
+| [1020-number-of-enclaves](https://github.com/lokesh2506/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/lokesh2506/LEETCODE/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
 | [1046-last-stone-weight](https://github.com/lokesh2506/LEETCODE/tree/master/1046-last-stone-weight) |
 | [1109-corporate-flight-bookings](https://github.com/lokesh2506/LEETCODE/tree/master/1109-corporate-flight-bookings) |
@@ -259,6 +260,7 @@
 | [0733-flood-fill](https://github.com/lokesh2506/LEETCODE/tree/master/0733-flood-fill) |
 | [0832-flipping-an-image](https://github.com/lokesh2506/LEETCODE/tree/master/0832-flipping-an-image) |
 | [0994-rotting-oranges](https://github.com/lokesh2506/LEETCODE/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/lokesh2506/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1672-richest-customer-wealth](https://github.com/lokesh2506/LEETCODE/tree/master/1672-richest-customer-wealth) |
 | [2352-equal-row-and-column-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/2352-equal-row-and-column-pairs) |
 ## Simulation
@@ -793,6 +795,7 @@
 | [0130-surrounded-regions](https://github.com/lokesh2506/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/lokesh2506/LEETCODE/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/lokesh2506/LEETCODE/tree/master/0695-max-area-of-island) |
+| [1020-number-of-enclaves](https://github.com/lokesh2506/LEETCODE/tree/master/1020-number-of-enclaves) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -987,6 +990,7 @@
 | [0872-leaf-similar-trees](https://github.com/lokesh2506/LEETCODE/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/lokesh2506/LEETCODE/tree/master/0938-range-sum-of-bst) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0979-distribute-coins-in-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/lokesh2506/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/lokesh2506/LEETCODE/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1110-delete-nodes-and-return-forest](https://github.com/lokesh2506/LEETCODE/tree/master/1110-delete-nodes-and-return-forest) |
@@ -1089,6 +1093,7 @@
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/lokesh2506/LEETCODE/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/lokesh2506/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/lokesh2506/LEETCODE/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
