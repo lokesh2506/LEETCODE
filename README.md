@@ -163,6 +163,7 @@
 | [1834-single-threaded-cpu](https://github.com/lokesh2506/LEETCODE/tree/master/1834-single-threaded-cpu) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/lokesh2506/LEETCODE/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/lokesh2506/LEETCODE/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [1905-count-sub-islands](https://github.com/lokesh2506/LEETCODE/tree/master/1905-count-sub-islands) |
 | [1920-build-array-from-permutation](https://github.com/lokesh2506/LEETCODE/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/lokesh2506/LEETCODE/tree/master/1929-concatenation-of-array) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/lokesh2506/LEETCODE/tree/master/1962-remove-stones-to-minimize-the-total) |
@@ -264,6 +265,7 @@
 | [1020-number-of-enclaves](https://github.com/lokesh2506/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1672-richest-customer-wealth](https://github.com/lokesh2506/LEETCODE/tree/master/1672-richest-customer-wealth) |
 | [1765-map-of-highest-peak](https://github.com/lokesh2506/LEETCODE/tree/master/1765-map-of-highest-peak) |
+| [1905-count-sub-islands](https://github.com/lokesh2506/LEETCODE/tree/master/1905-count-sub-islands) |
 | [2352-equal-row-and-column-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/2352-equal-row-and-column-pairs) |
 ## Simulation
 |  |
@@ -798,6 +800,7 @@
 | [0200-number-of-islands](https://github.com/lokesh2506/LEETCODE/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/lokesh2506/LEETCODE/tree/master/0695-max-area-of-island) |
 | [1020-number-of-enclaves](https://github.com/lokesh2506/LEETCODE/tree/master/1020-number-of-enclaves) |
+| [1905-count-sub-islands](https://github.com/lokesh2506/LEETCODE/tree/master/1905-count-sub-islands) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -1007,6 +1010,7 @@
 | [1382-balance-a-binary-search-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
+| [1905-count-sub-islands](https://github.com/lokesh2506/LEETCODE/tree/master/1905-count-sub-islands) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/lokesh2506/LEETCODE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2641-cousins-in-binary-tree-ii](https://github.com/lokesh2506/LEETCODE/tree/master/2641-cousins-in-binary-tree-ii) |
 ## Binary Tree
@@ -1106,6 +1110,7 @@
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [1765-map-of-highest-peak](https://github.com/lokesh2506/LEETCODE/tree/master/1765-map-of-highest-peak) |
+| [1905-count-sub-islands](https://github.com/lokesh2506/LEETCODE/tree/master/1905-count-sub-islands) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/lokesh2506/LEETCODE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2641-cousins-in-binary-tree-ii](https://github.com/lokesh2506/LEETCODE/tree/master/2641-cousins-in-binary-tree-ii) |
 ## DP on Trees
