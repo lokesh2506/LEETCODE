@@ -114,6 +114,7 @@
 | [0735-asteroid-collision](https://github.com/lokesh2506/LEETCODE/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/lokesh2506/LEETCODE/tree/master/0739-daily-temperatures) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/lokesh2506/LEETCODE/tree/master/0786-k-th-smallest-prime-fraction) |
+| [0827-making-a-large-island](https://github.com/lokesh2506/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0832-flipping-an-image](https://github.com/lokesh2506/LEETCODE/tree/master/0832-flipping-an-image) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/lokesh2506/LEETCODE/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0853-car-fleet](https://github.com/lokesh2506/LEETCODE/tree/master/0853-car-fleet) |
@@ -263,6 +264,7 @@
 | [0542-01-matrix](https://github.com/lokesh2506/LEETCODE/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/lokesh2506/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/lokesh2506/LEETCODE/tree/master/0733-flood-fill) |
+| [0827-making-a-large-island](https://github.com/lokesh2506/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0832-flipping-an-image](https://github.com/lokesh2506/LEETCODE/tree/master/0832-flipping-an-image) |
 | [0994-rotting-oranges](https://github.com/lokesh2506/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/lokesh2506/LEETCODE/tree/master/1020-number-of-enclaves) |
@@ -812,6 +814,7 @@
 | [0695-max-area-of-island](https://github.com/lokesh2506/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/lokesh2506/LEETCODE/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/lokesh2506/LEETCODE/tree/master/0785-is-graph-bipartite) |
+| [0827-making-a-large-island](https://github.com/lokesh2506/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/lokesh2506/LEETCODE/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1020-number-of-enclaves](https://github.com/lokesh2506/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/lokesh2506/LEETCODE/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -1014,6 +1017,7 @@
 | [0785-is-graph-bipartite](https://github.com/lokesh2506/LEETCODE/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/lokesh2506/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [0814-binary-tree-pruning](https://github.com/lokesh2506/LEETCODE/tree/master/0814-binary-tree-pruning) |
+| [0827-making-a-large-island](https://github.com/lokesh2506/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/lokesh2506/LEETCODE/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/lokesh2506/LEETCODE/tree/master/0938-range-sum-of-bst) |
@@ -1130,6 +1134,7 @@
 | [0783-minimum-distance-between-bst-nodes](https://github.com/lokesh2506/LEETCODE/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/lokesh2506/LEETCODE/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/lokesh2506/LEETCODE/tree/master/0802-find-eventual-safe-states) |
+| [0827-making-a-large-island](https://github.com/lokesh2506/LEETCODE/tree/master/0827-making-a-large-island) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/lokesh2506/LEETCODE/tree/master/0994-rotting-oranges) |
