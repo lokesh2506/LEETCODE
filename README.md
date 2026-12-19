@@ -157,6 +157,7 @@
 | [1590-make-sum-divisible-by-p](https://github.com/lokesh2506/LEETCODE/tree/master/1590-make-sum-divisible-by-p) |
 | [1672-richest-customer-wealth](https://github.com/lokesh2506/LEETCODE/tree/master/1672-richest-customer-wealth) |
 | [1695-maximum-erasure-value](https://github.com/lokesh2506/LEETCODE/tree/master/1695-maximum-erasure-value) |
+| [1722-minimize-hamming-distance-after-swap-operations](https://github.com/lokesh2506/LEETCODE/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/lokesh2506/LEETCODE/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/lokesh2506/LEETCODE/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1765-map-of-highest-peak](https://github.com/lokesh2506/LEETCODE/tree/master/1765-map-of-highest-peak) |
@@ -820,6 +821,7 @@
 | [1020-number-of-enclaves](https://github.com/lokesh2506/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/lokesh2506/LEETCODE/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/lokesh2506/LEETCODE/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1722-minimize-hamming-distance-after-swap-operations](https://github.com/lokesh2506/LEETCODE/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1905-count-sub-islands](https://github.com/lokesh2506/LEETCODE/tree/master/1905-count-sub-islands) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/lokesh2506/LEETCODE/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Longest Increasing Subsequence
@@ -1040,6 +1042,7 @@
 | [1382-balance-a-binary-search-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
+| [1722-minimize-hamming-distance-after-swap-operations](https://github.com/lokesh2506/LEETCODE/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1905-count-sub-islands](https://github.com/lokesh2506/LEETCODE/tree/master/1905-count-sub-islands) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/lokesh2506/LEETCODE/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/lokesh2506/LEETCODE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
