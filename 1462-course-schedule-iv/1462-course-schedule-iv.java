@@ -39,6 +39,8 @@ class Solution {
                 isPrerequisite[top][neighbor] = true;
 
                 // Transfer all previous prerequisites
+                // 0->1->2
+                // which means 0 -> 2 is also correct
                 for (int i = 0; i < numCourses; i++) {
                     if (isPrerequisite[i][top]) {
                         isPrerequisite[i][neighbor] = true;
