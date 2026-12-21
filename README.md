@@ -1049,6 +1049,7 @@
 | [1382-balance-a-binary-search-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
+| [1462-course-schedule-iv](https://github.com/lokesh2506/LEETCODE/tree/master/1462-course-schedule-iv) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/lokesh2506/LEETCODE/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1905-count-sub-islands](https://github.com/lokesh2506/LEETCODE/tree/master/1905-count-sub-islands) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/lokesh2506/LEETCODE/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
@@ -1160,6 +1161,7 @@
 | [1319-number-of-operations-to-make-network-connected](https://github.com/lokesh2506/LEETCODE/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
+| [1462-course-schedule-iv](https://github.com/lokesh2506/LEETCODE/tree/master/1462-course-schedule-iv) |
 | [1765-map-of-highest-peak](https://github.com/lokesh2506/LEETCODE/tree/master/1765-map-of-highest-peak) |
 | [1905-count-sub-islands](https://github.com/lokesh2506/LEETCODE/tree/master/1905-count-sub-islands) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/lokesh2506/LEETCODE/tree/master/1926-nearest-exit-from-entrance-in-maze) |
@@ -1238,6 +1240,7 @@
 | [0802-find-eventual-safe-states](https://github.com/lokesh2506/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/lokesh2506/LEETCODE/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/lokesh2506/LEETCODE/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1462-course-schedule-iv](https://github.com/lokesh2506/LEETCODE/tree/master/1462-course-schedule-iv) |
 | [2050-parallel-courses-iii](https://github.com/lokesh2506/LEETCODE/tree/master/2050-parallel-courses-iii) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/lokesh2506/LEETCODE/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Topological Sort
@@ -1246,6 +1249,7 @@
 | [0207-course-schedule](https://github.com/lokesh2506/LEETCODE/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/lokesh2506/LEETCODE/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/lokesh2506/LEETCODE/tree/master/0802-find-eventual-safe-states) |
+| [1462-course-schedule-iv](https://github.com/lokesh2506/LEETCODE/tree/master/1462-course-schedule-iv) |
 | [2050-parallel-courses-iii](https://github.com/lokesh2506/LEETCODE/tree/master/2050-parallel-courses-iii) |
 ## Directed Acyclic Graph
 |  |
