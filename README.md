@@ -177,6 +177,7 @@
 | [1991-find-the-middle-index-in-array](https://github.com/lokesh2506/LEETCODE/tree/master/1991-find-the-middle-index-in-array) |
 | [2050-parallel-courses-iii](https://github.com/lokesh2506/LEETCODE/tree/master/2050-parallel-courses-iii) |
 | [2090-k-radius-subarray-averages](https://github.com/lokesh2506/LEETCODE/tree/master/2090-k-radius-subarray-averages) |
+| [2097-valid-arrangement-of-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/lokesh2506/LEETCODE/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/lokesh2506/LEETCODE/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/lokesh2506/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -1053,6 +1054,7 @@
 | [1462-course-schedule-iv](https://github.com/lokesh2506/LEETCODE/tree/master/1462-course-schedule-iv) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/lokesh2506/LEETCODE/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1905-count-sub-islands](https://github.com/lokesh2506/LEETCODE/tree/master/1905-count-sub-islands) |
+| [2097-valid-arrangement-of-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/lokesh2506/LEETCODE/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/lokesh2506/LEETCODE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2641-cousins-in-binary-tree-ii](https://github.com/lokesh2506/LEETCODE/tree/master/2641-cousins-in-binary-tree-ii) |
@@ -1245,6 +1247,7 @@
 | [1319-number-of-operations-to-make-network-connected](https://github.com/lokesh2506/LEETCODE/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1462-course-schedule-iv](https://github.com/lokesh2506/LEETCODE/tree/master/1462-course-schedule-iv) |
 | [2050-parallel-courses-iii](https://github.com/lokesh2506/LEETCODE/tree/master/2050-parallel-courses-iii) |
+| [2097-valid-arrangement-of-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/lokesh2506/LEETCODE/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Topological Sort
 |  |
@@ -1277,4 +1280,16 @@
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/lokesh2506/LEETCODE/tree/master/0802-find-eventual-safe-states) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
