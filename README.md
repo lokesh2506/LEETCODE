@@ -157,6 +157,7 @@
 | [1539-kth-missing-positive-number](https://github.com/lokesh2506/LEETCODE/tree/master/1539-kth-missing-positive-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/lokesh2506/LEETCODE/tree/master/1552-magnetic-force-between-two-balls) |
 | [1590-make-sum-divisible-by-p](https://github.com/lokesh2506/LEETCODE/tree/master/1590-make-sum-divisible-by-p) |
+| [1631-path-with-minimum-effort](https://github.com/lokesh2506/LEETCODE/tree/master/1631-path-with-minimum-effort) |
 | [1672-richest-customer-wealth](https://github.com/lokesh2506/LEETCODE/tree/master/1672-richest-customer-wealth) |
 | [1695-maximum-erasure-value](https://github.com/lokesh2506/LEETCODE/tree/master/1695-maximum-erasure-value) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/lokesh2506/LEETCODE/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
@@ -274,6 +275,7 @@
 | [0994-rotting-oranges](https://github.com/lokesh2506/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/lokesh2506/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/lokesh2506/LEETCODE/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/lokesh2506/LEETCODE/tree/master/1631-path-with-minimum-effort) |
 | [1672-richest-customer-wealth](https://github.com/lokesh2506/LEETCODE/tree/master/1672-richest-customer-wealth) |
 | [1765-map-of-highest-peak](https://github.com/lokesh2506/LEETCODE/tree/master/1765-map-of-highest-peak) |
 | [1905-count-sub-islands](https://github.com/lokesh2506/LEETCODE/tree/master/1905-count-sub-islands) |
@@ -595,6 +597,7 @@
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/lokesh2506/LEETCODE/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1539-kth-missing-positive-number](https://github.com/lokesh2506/LEETCODE/tree/master/1539-kth-missing-positive-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/lokesh2506/LEETCODE/tree/master/1552-magnetic-force-between-two-balls) |
+| [1631-path-with-minimum-effort](https://github.com/lokesh2506/LEETCODE/tree/master/1631-path-with-minimum-effort) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/lokesh2506/LEETCODE/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1802-maximum-value-at-a-given-index-in-a-bounded-array](https://github.com/lokesh2506/LEETCODE/tree/master/1802-maximum-value-at-a-given-index-in-a-bounded-array) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/lokesh2506/LEETCODE/tree/master/1855-maximum-distance-between-a-pair-of-values) |
@@ -733,6 +736,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/lokesh2506/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/lokesh2506/LEETCODE/tree/master/1046-last-stone-weight) |
 | [1405-longest-happy-string](https://github.com/lokesh2506/LEETCODE/tree/master/1405-longest-happy-string) |
+| [1631-path-with-minimum-effort](https://github.com/lokesh2506/LEETCODE/tree/master/1631-path-with-minimum-effort) |
 | [1834-single-threaded-cpu](https://github.com/lokesh2506/LEETCODE/tree/master/1834-single-threaded-cpu) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/lokesh2506/LEETCODE/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/lokesh2506/LEETCODE/tree/master/2462-total-cost-to-hire-k-workers) |
@@ -832,6 +836,7 @@
 | [1020-number-of-enclaves](https://github.com/lokesh2506/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/lokesh2506/LEETCODE/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/lokesh2506/LEETCODE/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1631-path-with-minimum-effort](https://github.com/lokesh2506/LEETCODE/tree/master/1631-path-with-minimum-effort) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/lokesh2506/LEETCODE/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1905-count-sub-islands](https://github.com/lokesh2506/LEETCODE/tree/master/1905-count-sub-islands) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/lokesh2506/LEETCODE/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
@@ -1057,6 +1062,7 @@
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [1462-course-schedule-iv](https://github.com/lokesh2506/LEETCODE/tree/master/1462-course-schedule-iv) |
+| [1631-path-with-minimum-effort](https://github.com/lokesh2506/LEETCODE/tree/master/1631-path-with-minimum-effort) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/lokesh2506/LEETCODE/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1905-count-sub-islands](https://github.com/lokesh2506/LEETCODE/tree/master/1905-count-sub-islands) |
 | [2097-valid-arrangement-of-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
@@ -1171,6 +1177,7 @@
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/lokesh2506/LEETCODE/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [1462-course-schedule-iv](https://github.com/lokesh2506/LEETCODE/tree/master/1462-course-schedule-iv) |
+| [1631-path-with-minimum-effort](https://github.com/lokesh2506/LEETCODE/tree/master/1631-path-with-minimum-effort) |
 | [1765-map-of-highest-peak](https://github.com/lokesh2506/LEETCODE/tree/master/1765-map-of-highest-peak) |
 | [1905-count-sub-islands](https://github.com/lokesh2506/LEETCODE/tree/master/1905-count-sub-islands) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/lokesh2506/LEETCODE/tree/master/1926-nearest-exit-from-entrance-in-maze) |
@@ -1301,4 +1308,8 @@
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/lokesh2506/LEETCODE/tree/master/0332-reconstruct-itinerary) |
 | [2097-valid-arrangement-of-pairs](https://github.com/lokesh2506/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/lokesh2506/LEETCODE/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
